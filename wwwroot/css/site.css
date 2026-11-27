@@ -484,12 +484,24 @@ section {
 }
 
 .why-us-section {
-    background: #F1F4F8;
+    background: #102A43;
     border-radius: 12px;
     padding-left: 25px;
     padding-right: 25px;
 }
 
+/* Bölüm başlığı ve açıklaması */
+.why-us-section > .container > h2,
+.why-us-section > .container > p {
+    color: #FFFFFF;
+}
+
+/* Beyaz kartların içindeki yazılar */
+.why-us-section .value-card h3,
+.why-us-section .value-card h4,
+.why-us-section .value-card p {
+    color: #102A43;
+}
 .value-card {
     background: #fff;
     border: 1px solid #e5eaf0;
@@ -1447,4 +1459,49 @@ section {
 
 .footer a:hover {
     color: #ffffff;
+}
+
+/* Neden Bizi Tercih Etmelisiniz? bölümündeki başlıklar */
+.about-page .why-us-section .section-eyebrow {
+    color: #168BFF !important;
+}
+
+.about-page .why-us-section h2,
+.about-page .why-us-section > .container > p {
+    color: #FFFFFF !important;
+}
+
+/* Beyaz kartların içindeki yazılar koyu kalsın */
+.about-page .why-us-section .value-card h3,
+.about-page .why-us-section .value-card h4,
+.about-page .why-us-section .value-card p {
+    color: #102A43 !important;
+}
+
+.why-us-section .section-heading p {
+    color: #FFFFFF !important;
+}
+
+.about-page p {
+    color: #FFFFFF !important;
+}
+
+/* Beyaz kartların içindeki açıklamalar koyu kalsın */
+.about-page .value-card p {
+    color: #102A43 !important;
+}
+
+/* Kurumsal Hikâyemiz bölümündeki açıklamalar */
+.about-page > .container p {
+    color: #000000 !important;
+}
+
+/* Neden Bizi Tercih Etmelisiniz? bölümündeki açıklama beyaz kalsın */
+.about-page .why-us-section p {
+    color: #FFFFFF !important;
+}
+
+/* Beyaz kartların içindeki açıklamalar siyah kalsın */
+.about-page .why-us-section .value-card p {
+    color: #000000 !important;
 }
