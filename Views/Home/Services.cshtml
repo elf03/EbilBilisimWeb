@@ -1,62 +1,150 @@
 @using EBilBilisimWeb
 @using Microsoft.Extensions.Localization
+@using System.Globalization
 @inject IStringLocalizer<SharedResource> Localizer
 
 @{
     ViewData["Title"] = Localizer["OurServices"];
+    var isEnglish = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "en";
 }
 
-<!-- SERVICES -->
-<section class="services-page py-5">
+<section class="services-page">
     <div class="container">
 
-      <div class="text-center mb-5">
-    <span class="section-eyebrow">E-BİL BİLİŞİM</span>
-    <h1 class="fw-bold mt-2">
-        @Localizer["OurServices"]
-    </h1>
-    <p class="text-muted">
-        @Localizer["SubSlogan"]
-    </p>
-</div>
-<div class="row g-4">
+        <header class="services-heading">
+            <span class="section-eyebrow">E-BİL BİLİŞİM</span>
+            <h1>@Localizer["OurServices"]</h1>
+            <p>@Localizer["SubSlogan"]</p>
+        </header>
 
-    <div class="col-md-4">
-        <div class="service-card p-4 h-100">
-            @Localizer["CameraSystems"]
+        <div class="row g-4">
+
+            <div class="col-sm-6 col-lg-4">
+                <article class="service-card">
+                    <img src="~/images/services/camera-systems.jpg"
+                         alt="Kamera ve güvenlik sistemleri"
+                         class="service-card-image" />
+                    <div class="service-card-content">
+                        <span class="service-card-number">01</span>
+                        <h2>@Localizer["CameraSystems"]</h2>
+                        <p>
+                            @(isEnglish
+                                ? "Security camera and monitoring solutions for your spaces."
+                                : "Yaşam ve çalışma alanlarınız için kamera ve izleme çözümleri.")
+                        </p>
+                        <a asp-controller="Home" asp-action="Contact" class="service-card-link">
+                            @(isEnglish ? "Get in touch" : "Bilgi alın")
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <article class="service-card">
+                    <img src="~/images/services/audio-visual.jpg"
+                         alt="Ses ve görüntü sistemleri"
+                         class="service-card-image" />
+                    <div class="service-card-content">
+                        <span class="service-card-number">02</span>
+                        <h2>@Localizer["AudioVisual"]</h2>
+                        <p>
+                            @(isEnglish
+                                ? "Reliable audio and visual systems for businesses and shared spaces."
+                                : "İşletmeler ve ortak kullanım alanları için ses ve görüntü çözümleri.")
+                        </p>
+                        <a asp-controller="Home" asp-action="Contact" class="service-card-link">
+                            @(isEnglish ? "Get in touch" : "Bilgi alın")
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <article class="service-card">
+                    <img src="~/images/services/fire-detection.jpg"
+                         alt="Yangın algılama sistemi"
+                         class="service-card-image" />
+                    <div class="service-card-content">
+                        <span class="service-card-number">03</span>
+                        <h2>@Localizer["FireDetection"]</h2>
+                        <p>
+                            @(isEnglish
+                                ? "Fire detection and early warning solutions for safer buildings."
+                                : "Binalar için yangını erken algılamaya yönelik güvenlik çözümleri.")
+                        </p>
+                        <a asp-controller="Home" asp-action="Contact" class="service-card-link">
+                            @(isEnglish ? "Get in touch" : "Bilgi alın")
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <article class="service-card">
+                    <img src="~/images/services/infrastructure.jpg"
+                         alt="Altyapı ve kablolama çözümleri"
+                         class="service-card-image" />
+                    <div class="service-card-content">
+                        <span class="service-card-number">04</span>
+                        <h2>@Localizer["Infrastructure"]</h2>
+                        <p>
+                            @(isEnglish
+                                ? "Structured cabling and infrastructure solutions for connected systems."
+                                : "Birbirine bağlı sistemler için düzenli ve güvenilir altyapı çözümleri.")
+                        </p>
+                        <a asp-controller="Home" asp-action="Contact" class="service-card-link">
+                            @(isEnglish ? "Get in touch" : "Bilgi alın")
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <article class="service-card">
+                    <img src="~/images/services/central-broadcast.jpg"
+                         alt="Merkezi yayın sistemi"
+                         class="service-card-image" />
+                    <div class="service-card-content">
+                        <span class="service-card-number">05</span>
+                        <h2>@Localizer["CentralBroadcast"]</h2>
+                        <p>
+                            @(isEnglish
+                                ? "Central broadcast and announcement systems for buildings and facilities."
+                                : "Bina ve tesisler için merkezi yayın ve anons sistemleri.")
+                        </p>
+                        <a asp-controller="Home" asp-action="Contact" class="service-card-link">
+                            @(isEnglish ? "Get in touch" : "Bilgi alın")
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+                <article class="service-card">
+                    <img src="~/images/services/computer-peripherals.jpg"
+                         alt="Bilgisayar ve çevre birimleri"
+                         class="service-card-image" />
+                    <div class="service-card-content">
+                        <span class="service-card-number">06</span>
+                        <h2>@Localizer["ComputerPeripherals"]</h2>
+                        <p>
+                            @(isEnglish
+                                ? "Computer equipment and peripherals for everyday business needs."
+                                : "Günlük iş ihtiyaçlarına yönelik bilgisayar ekipmanları ve çevre birimleri.")
+                        </p>
+                        <a asp-controller="Home" asp-action="Contact" class="service-card-link">
+                            @(isEnglish ? "Get in touch" : "Bilgi alın")
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
         </div>
     </div>
-
-    <div class="col-md-4">
-     <div class="service-card p-4 h-100">
-            @Localizer["AudioVisual"]
-        </div>
-    </div>
-
-    <div class="col-md-4">
-        <div class="service-card p-4 h-100">
-            @Localizer["FireDetection"]
-        </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="service-card p-4 h-100">
-            @Localizer["Infrastructure"]
-        </div>
-    </div>
-
-    <div class="col-md-4">
-       <div class="service-card p-4 h-100">
-            @Localizer["CentralBroadcast"]
-        </div>
-    </div>
-
-    <div class="col-md-4">
-      <div class="service-card p-4 h-100">
-            @Localizer["ComputerPeripherals"]
-        </div>
-    </div>
-
-</div>
-  </div>
 </section>

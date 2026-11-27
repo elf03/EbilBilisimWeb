@@ -1,37 +1,28 @@
-﻿@using EBilBilisimWeb
-@using Microsoft.Extensions.Localization
-@using System.Globalization
-@inject IStringLocalizer<SharedResource> Localizer
-
+﻿@{
+    var title = ViewData["Title"] as string ?? "E-Bil Bilişim";
+}
 
 <!DOCTYPE html>
-<html lang="@CultureInfo.CurrentUICulture.TwoLetterISOLanguageName">
+<html lang="tr">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>@ViewData["Title"] - E-Bil Bilişim</title>
-
-    <meta name="description" content="E-Bil Bilişim - Güvenilir teknoloji, kesintisiz hizmet. Kamera, güvenlik, yangın algılama ve bilişim çözümleri." />
+    <title>@title - E-Bil Bilişim</title>
 
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/EBilBilisimWeb.styles.css" asp-append-version="true" />
 </head>
 
 <body>
-
-    <!-- NAVBAR -->
     <header>
-        <nav class="navbar navbar-expand-lg ebil-navbar">
+        <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #102A43;">
             <div class="container">
-
-                <a class="navbar-brand ebil-logo"
-                   asp-controller="Home"
-                   asp-action="Index">
-                    E-BİL <span>BİLİŞİM</span>
-                </a>
-
+              <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+    <img src="~/images/ebil-logo.png"
+         alt="E-Bil Bilişim"
+         class="navbar-logo" />
+</a>
                 <button class="navbar-toggler"
                         type="button"
                         data-bs-toggle="collapse"
@@ -39,142 +30,77 @@
                         aria-controls="mainNavbar"
                         aria-expanded="false"
                         aria-label="Menüyü aç">
-
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
                 <div class="collapse navbar-collapse" id="mainNavbar">
-
-                    <ul class="navbar-nav ms-auto align-items-lg-center">
-
-                       <li class="nav-item">
-    <a class="nav-link" asp-controller="Home" asp-action="Index">
-        @Localizer["Home"]
-    </a>
-</li>
-
-<li class="nav-item">
-    <a class="nav-link" asp-controller="Home" asp-action="About">
-        @Localizer["About"]
-    </a>
-</li>
-
-<li class="nav-item">
-    <a class="nav-link" asp-controller="Home" asp-action="Services">
-        @Localizer["Services"]
-    </a>
-</li>
-
-<li class="nav-item">
-    <a class="nav-link" asp-controller="Home" asp-action="Partners">
-        @Localizer["Partners"]
-    </a>
-</li>
-
-<li class="nav-item">
-    <a class="nav-link" asp-controller="Home" asp-action="References">
-        @Localizer["References"]
-    </a>
-</li>
-
-<li class="nav-item">
-    <a class="nav-link" asp-controller="Home" asp-action="Contact">
-        @Localizer["Contact"]
-    </a>
-</li>
-
-<li class="nav-item language-selector">
-    <a href="@Url.Action("SetLanguage", "Language", new {
-        culture = "tr",
-        returnUrl = Context.Request.Path.Value + Context.Request.QueryString.Value
-    })"
-       class="@(CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "tr" ? "active" : "")">
-        TR
-    </a>
-
-    <span>|</span>
-
-    <a href="@Url.Action("SetLanguage", "Language", new {
-        culture = "en",
-        returnUrl = Context.Request.Path.Value + Context.Request.QueryString.Value
-    })"
-       class="@(CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "en" ? "active" : "")">
-        EN
-    </a>
-</li>
-
-
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">Ana Sayfa</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="About">Hakkımızda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Services">Hizmetlerimiz</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Partners">İş Ortaklarımız</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="References">Referanslarımız</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Contact">İletişim</a>
+                        </li>
                     </ul>
-
                 </div>
             </div>
         </nav>
     </header>
 
-    <!-- PAGE CONTENT -->
     <main role="main">
         @RenderBody()
     </main>
 
-    <!-- FOOTER -->
-    <footer class="ebil-footer">
-
+    <footer class="footer">
         <div class="container">
-
             <div class="row gy-4">
-
-                <div class="col-lg-4">
-                    <a class="footer-logo"
-                       asp-controller="Home"
-                       asp-action="Index">
-                        E-BİL BİLİŞİM
-                    </a>
-
-              <p class="footer-description">
-                @Localizer["SubSlogan"]
-                @Localizer["MainSlogan"]
-                </p>
+                <div class="col-md-6">
+                    <h5 class="fw-bold">E-Bil Bilişim</h5>
+                    <p>Güvenilir Teknoloji, Kesintisiz Hizmet.</p>
+                    <p>Projeleriniz bizim için önemli!</p>
                 </div>
 
-                <div class="col-lg-4">
-                    <h5>@Localizer["QuickLinks"]</h5>
-
-                <ul class="footer-links">
-                <li><a asp-controller="Home" asp-action="Index">@Localizer["Home"]</a></li>
-                <li><a asp-controller="Home" asp-action="About">@Localizer["About"]</a></li>
-                <li><a asp-controller="Home" asp-action="Services">@Localizer["Services"]</a></li>
-                <li><a asp-controller="Home" asp-action="Partners">@Localizer["Partners"]</a></li>
-                <li><a asp-controller="Home" asp-action="References">@Localizer["References"]</a></li>
-                <li><a asp-controller="Home" asp-action="Contact">@Localizer["Contact"]</a></li>
-                </ul>
-                </div>
-
-                <div class="col-lg-4">
-                    <h5>@Localizer["Contact"]</h5>
-
-                   <p>
-                       @Localizer["FooterContactDescription"]
+                <div class="col-md-6 footer-contact-details">
+                    <h5 class="fw-bold">İletişim Bilgileri</h5>
+                    <p><strong>Yetkili:</strong> Atilla Bilmiş</p>
+                    <p><strong>Adres:</strong> Doğa Evleri Sitesi C2-30 No:23</p>
+                    <p>
+                        <strong>Telefon:</strong>
+                        <a href="tel:+905337604588">0533 760 4588</a>
+                    </p>
+                    <p>
+                        <strong>E-posta:</strong>
+                        <a href="mailto:abilmis@ebilbilisim.com">abilmis@ebilbilisim.com</a>
                     </p>
                 </div>
-
             </div>
 
-            <div class="footer-bottom">
-               <p>
-                    &copy; @DateTime.Now.Year E-Bil Bilişim.
-                    @Localizer["Copyright"]
-                </p>
-            </div>
+            <hr class="border-light opacity-25" />
 
+            <div class="text-center">
+                <small>
+                    &copy; @DateTime.Now.Year E-Bil Bilişim. Tüm hakları saklıdır.
+                </small>
+            </div>
         </div>
-
     </footer>
 
-    <!-- SCRIPTS -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
 
     @await RenderSectionAsync("Scripts", required: false)
-
 </body>
 </html>
