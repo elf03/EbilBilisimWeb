@@ -1,0 +1,733 @@
+
+/* =========================================
+   E-BIL BILISIM - CORPORATE DESIGN SYSTEM
+========================================= */
+
+:root {
+    --ebil-navy: #102A43;
+    --ebil-blue: #168BFF;
+    --ebil-red: #E53935;
+    --ebil-white: #FFFFFF;
+    --ebil-light: #F1F4F8;
+    --ebil-text: #334E68;
+    --ebil-muted: #627D98;
+    --ebil-border: #D9E2EC;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--ebil-text);
+    background: var(--ebil-white);
+    line-height: 1.7;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.ebil-navbar {
+    min-height: 82px;
+    background: var(--ebil-white);
+    border-bottom: 1px solid var(--ebil-border);
+    box-shadow: 0 3px 15px rgba(16, 42, 67, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.ebil-logo {
+    color: var(--ebil-navy) !important;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.ebil-logo span {
+    color: var(--ebil-blue);
+}
+
+.ebil-navbar .nav-link {
+    color: var(--ebil-navy) !important;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 14px !important;
+    transition: color 0.3s ease;
+}
+
+.ebil-navbar .nav-link:hover {
+    color: var(--ebil-blue) !important;
+}
+
+.contact-nav-link {
+    background: var(--ebil-blue);
+    color: var(--ebil-white) !important;
+    border-radius: 6px;
+    margin-left: 10px;
+    padding: 10px 20px !important;
+}
+
+.ebil-navbar .contact-nav-link:hover {
+    background: var(--ebil-navy);
+    color: var(--ebil-white) !important;
+}
+
+/* =========================================
+   LANGUAGE SELECTOR
+========================================= */
+
+.language-selector {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: 15px;
+}
+
+.language-selector a {
+    color: var(--ebil-navy);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 7px 9px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.language-selector a:hover,
+.language-selector a.active {
+    background: var(--ebil-light);
+    color: var(--ebil-blue);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.ebil-footer {
+    background: var(--ebil-navy);
+    color: var(--ebil-white);
+    padding: 65px 0 0;
+    margin-top: 70px;
+}
+
+.footer-logo {
+    color: var(--ebil-white);
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.footer-description {
+    color: #BCCCDC;
+    max-width: 320px;
+    margin-top: 18px;
+}
+
+.ebil-footer h5 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.ebil-footer p {
+    color: #BCCCDC;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #BCCCDC;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--ebil-blue);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    padding: 22px 0 10px;
+    margin-top: 45px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* =========================================
+   GENERAL ELEMENTS
+========================================= */
+
+a {
+    transition: all 0.3s ease;
+}
+
+button,
+.btn {
+    transition: all 0.3s ease;
+}
+
+::selection {
+    background: var(--ebil-blue);
+    color: var(--ebil-white);
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .ebil-navbar {
+        padding: 12px 0;
+    }
+
+    .ebil-navbar .navbar-collapse {
+        padding: 15px 0;
+    }
+
+    .ebil-navbar .nav-link {
+        padding: 10px 5px !important;
+    }
+
+    .contact-nav-link {
+        display: inline-block;
+        margin: 8px 0;
+    }
+
+    .language-selector {
+        margin: 10px 0;
+    }
+
+    .ebil-footer {
+        padding-top: 45px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .ebil-logo {
+        font-size: 21px;
+    }
+
+    .ebil-footer {
+        margin-top: 40px;
+    }
+}
+
+/* REFERENCES SECTION */
+.references-section {
+    padding: 90px 0;
+    background: #f5f7fa;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    color: #168bff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    color: #102a43;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.references-subheading {
+    margin: 0 0 25px;
+}
+
+.references-subheading h3 {
+    color: #102a43;
+    font-size: 23px;
+    font-weight: 700;
+    padding-left: 15px;
+    border-left: 4px solid #168bff;
+}
+
+.reference-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.reference-logo-card {
+    height: 145px;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e5eaf0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.reference-logo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16, 42, 67, .09);
+}
+
+.reference-logo-card img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.project-heading {
+    margin-top: 70px;
+}
+
+.project-reference-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.project-reference-card {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    padding: 18px 20px;
+    background: #fff;
+    border: 1px solid #e5eaf0;
+    border-left: 3px solid #168bff;
+    border-radius: 6px;
+    color: #334e68;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    transition: .2s ease;
+}
+
+.project-reference-card:hover {
+    border-left-color: #e53935;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(16, 42, 67, .07);
+}
+
+@media (max-width: 992px) {
+    .reference-logo-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .project-reference-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 576px) {
+    .references-section {
+        padding: 60px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .reference-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .reference-logo-card {
+        height: 115px;
+        padding: 14px;
+    }
+
+    .project-reference-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-heading {
+        margin-top: 50px;
+    }
+}
+
+/* SOLUTION PARTNERS */
+.partners-section {
+    padding: 85px 0;
+    background: #ffffff;
+}
+
+.partners-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.partners-heading h2 {
+    color: #102a43;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.partners-heading p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.partners-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.partner-logo-card {
+    min-height: 145px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border: 1px solid #edf0f4;
+    border-radius: 8px;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.partner-logo-card img {
+    max-width: 100%;
+    max-height: 95px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.partner-logo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16, 42, 67, .09);
+}
+
+@media (max-width: 768px) {
+    .partners-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .partner-logo-card {
+        min-height: 115px;
+        padding: 18px;
+    }
+
+    .partner-logo-card img {
+        max-height: 75px;
+    }
+
+    .partners-heading h2 {
+        font-size: 28px;
+    }
+}
+
+.about-page {
+    background: #fff;
+    color: #334155;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h4 {
+    color: #102A43;
+}
+
+.about-page p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.about-page .section-eyebrow {
+    color: #168BFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.why-us-section {
+    background: #F1F4F8;
+    border-radius: 12px;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.value-card {
+    background: #fff;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16, 42, 67, .08);
+}
+
+.company-value-item {
+    height: 100%;
+    background: #fff;
+    border: 1px solid #e5eaf0;
+    border-radius: 8px;
+    color: #102A43;
+    font-weight: 600;
+}
+.services-page {
+    background: #F1F4F8;
+    min-height: 500px;
+}
+
+.services-page h1 {
+    color: #102A43;
+}
+
+.services-page .section-eyebrow {
+    color: #168BFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.service-card {
+    background: #fff;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    color: #102A43;
+    font-weight: 600;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16, 42, 67, .09);
+}
+
+/* ÇÖZÜM ORTAKLARI SAYFASI */
+
+.partners-section {
+    padding: 85px 0;
+    background: #fff;
+}
+
+.partners-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+}
+
+.partners-heading h1 {
+    color: #102A43;
+    font-size: 36px;
+    font-weight: 800;
+    margin: 14px 0;
+}
+
+.partners-heading p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.partners-heading .section-eyebrow {
+    color: #168BFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.partners-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.partner-logo-card {
+    min-height: 145px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 8px;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.partner-logo-card img {
+    max-width: 100%;
+    max-height: 95px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.partner-logo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16,42,67,.09);
+}
+
+@media (max-width: 768px) {
+    .partners-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .partner-logo-card {
+        min-height: 115px;
+        padding: 18px;
+    }
+
+    .partner-logo-card img {
+        max-height: 75px;
+    }
+
+    .partners-heading h1 {
+        font-size: 28px;
+    }
+}
+
+/* REFERANSLAR SAYFASI */
+
+.references-section {
+    padding: 85px 0;
+    background: #F1F4F8;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h1 {
+    color: #102A43;
+    font-size: 36px;
+    font-weight: 800;
+    margin: 14px 0;
+}
+
+.section-heading p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.section-heading .section-eyebrow {
+    color: #168BFF;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.references-subheading {
+    margin: 35px 0 25px;
+}
+
+.references-subheading h3 {
+    color: #102A43;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.reference-logo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.reference-logo-card {
+    min-height: 135px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+    transition: .25s ease;
+}
+
+.reference-logo-card img {
+    max-width: 100%;
+    max-height: 85px;
+    object-fit: contain;
+}
+
+.reference-logo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(16,42,67,.08);
+}
+
+.project-reference-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.project-reference-card {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #e5eaf0;
+    border-left: 3px solid #168BFF;
+    border-radius: 8px;
+    color: #102A43;
+    font-weight: 500;
+    transition: .25s ease;
+}
+
+.project-reference-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(16,42,67,.07);
+}
+
+@media (max-width: 768px) {
+    .reference-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-reference-grid {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+
+    .section-heading h1 {
+        font-size: 28px;
+    }
+}

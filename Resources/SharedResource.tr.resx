@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+
+  <data name="Home" xml:space="preserve"><value>Ana Sayfa</value></data>
+  <data name="About" xml:space="preserve"><value>Hakkımızda</value></data>
+  <data name="Services" xml:space="preserve"><value>Hizmetlerimiz</value></data>
+  <data name="References" xml:space="preserve"><value>Referanslarımız</value></data>
+  <data name="Contact" xml:space="preserve"><value>İletişim</value></data>
+  <data name="MainSlogan" xml:space="preserve"><value>Projeleriniz bizim için önemli!</value></data>
+  <data name="SubSlogan" xml:space="preserve"><value>Güvenilir Teknoloji, Kesintisiz Hizmet.</value></data>
+  <data name="OurServices" xml:space="preserve"><value>Hizmetlerimiz</value></data>
+  <data name="OurReferences" xml:space="preserve"><value>Referanslarımız</value></data>
+  <data name="ContactUs" xml:space="preserve"><value>Bizimle İletişime Geçin</value></data>
+
+<data name="CameraSystems" xml:space="preserve"><value>Kamera ve Güvenlik Sistemleri</value></data>
+<data name="AudioVisual" xml:space="preserve"><value>Ses ve Görüntü Sistemleri</value></data>
+<data name="FireDetection" xml:space="preserve"><value>Yangın Algılama Sistemleri</value></data>
+<data name="Infrastructure" xml:space="preserve"><value>Altyapı Kablolama Çözümleri</value></data>
+<data name="CentralBroadcast" xml:space="preserve"><value>Merkezi Yayın Sistemi</value></data>
+<data name="ComputerPeripherals" xml:space="preserve"><value>Bilgisayar Çevre Birimleri</value></data>
+<data name="ReferencesDescription" xml:space="preserve"><value>Güvenilir iş ortaklarımız ve çözüm ortaklarımız.</value></data>
+
+<data name="QuickLinks" xml:space="preserve"><value>Hızlı Bağlantılar</value></data>
+<data name="FooterContactDescription" xml:space="preserve"><value>Projeleriniz ve sorularınız için bizimle iletişime geçebilirsiniz.</value></data>
+<data name="Copyright" xml:space="preserve"><value>Tüm hakları saklıdır.</value></data>
+
+
+<data name="CorporateReferences" xml:space="preserve"><value>Kurum ve Marka Logoları</value></data>
+<data name="ProjectReferences" xml:space="preserve"><value>Proje ve İş Ortaklarımız</value></data>
+
+<data name="Ref01" xml:space="preserve"><value>GÜBRETAŞ</value></data>
+<data name="Ref02" xml:space="preserve"><value>TARNET</value></data>
+<data name="Ref03" xml:space="preserve"><value>Tarım Kredi Kooperatifleri</value></data>
+<data name="Ref04" xml:space="preserve"><value>Avrupa Birliği ve Mali Yardımları Daire Başkanlığı</value></data>
+<data name="Ref05" xml:space="preserve"><value>Sincan Tapu Kadastro Elvankent Yeni Bina</value></data>
+<data name="Ref06" xml:space="preserve"><value>Milas 500 Kişilik Öğrenci Yurdu</value></data>
+<data name="Ref07" xml:space="preserve"><value>Gelir Politikaları Genel Müdürlüğü</value></data>
+<data name="Ref08" xml:space="preserve"><value>Tabiat Varlıklarını Koruma Genel Müdürlüğü</value></data>
+<data name="Ref09" xml:space="preserve"><value>Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü</value></data>
+<data name="Ref10" xml:space="preserve"><value>VakıfBank Caddebostan Şube Tadilatı</value></data>
+<data name="Ref11" xml:space="preserve"><value>VakıfBank Dicle Şubesi İnşaatı</value></data>
+<data name="Ref12" xml:space="preserve"><value>Keçiören Nüfus Müdürlüğü</value></data>
+<data name="Ref13" xml:space="preserve"><value>Altındağ Nüfus Müdürlüğü</value></data>
+<data name="Ref14" xml:space="preserve"><value>Mamak Nüfus Müdürlüğü</value></data>
+<data name="Ref15" xml:space="preserve"><value>Üçer Mühendislik A.Ş.</value></data>
+<data name="Ref16" xml:space="preserve"><value>ON TASRAIM LTD. ŞTİ.</value></data>
+<data name="Ref17" xml:space="preserve"><value>Karton Reklam Prodüksiyon Ltd. Şti.</value></data>
+<data name="Ref18" xml:space="preserve"><value>Ani Medya Prodüksiyon Ltd. Şti.</value></data>
+<data name="Ref19" xml:space="preserve"><value>Kamu Hastaneleri Birliği Babaeski Devlet Hastanesi</value></data>
+<data name="Ref20" xml:space="preserve"><value>Milli Kütüphane</value></data>
+<data name="Ref21" xml:space="preserve"><value>Fatih Eğitim Projesi Altyapı Kablolama</value></data>
+<data name="Ref22" xml:space="preserve"><value>SGK</value></data>
+<data name="Ref23" xml:space="preserve"><value>Ankara Büyükşehir Belediyesi</value></data>
+<data name="Ref24" xml:space="preserve"><value>Türk Telekom</value></data>
+<data name="Ref25" xml:space="preserve"><value>İzmir Şirinyer NATO Üssü</value></data>
+<data name="Ref26" xml:space="preserve"><value>Kara Kuvvetleri Komutanlığı</value></data>
+<data name="Ref27" xml:space="preserve"><value>Kırıkkale Emniyet Genel Müdürlüğü</value></data>
+
+<data name="Partners" xml:space="preserve"><value>Çözüm Ortaklarımız</value></data>
+<data name="PartnersDescription" xml:space="preserve"><value>Birlikte çalıştığımız teknoloji markaları ve çözüm ortaklarımız.</value></data>
+
+<data name="AboutSubtitle" xml:space="preserve">
+  <value>Güvenilir Teknoloji, Kesintisiz Hizmet.</value>
+</data>
+<data name="OurStory" xml:space="preserve">
+  <value>Kurumsal Hikâyemiz</value>
+</data>
+<data name="AboutHistory1" xml:space="preserve">
+  <value>1997 yılında İlkadım Bilgisayar olarak kurulan şirketimiz, kurucu ortaklık yapısındaki değişikliğin ardından 2013 yılında E-Bil Bilişim ve Teknoloji Hizmetleri adıyla sektördeki faaliyetlerine devam etmektedir.</value>
+</data>
+<data name="AboutHistory2" xml:space="preserve">
+  <value>Kuruluşumuzdan bu yana kamu kurum ve kuruluşlarının yanı sıra özel sektör firmalarına da bilişim sektörünün birçok alanında hizmet vermekteyiz. Teknolojik danışmanlık, altyapı kablolama ve ürün tedariki gibi alanlarda müşterilerimize çözüm üretiyoruz.</value>
+</data>
+<data name="AboutHistory3" xml:space="preserve">
+  <value>E-Bil olarak inovasyona dayalı sürdürülebilir büyüme ve başarı hedefiyle sektördeki çalışmalarımızı ve yatırımlarımızı sürdürüyoruz. Sistem entegratörü olmanın ötesinde, anahtar teslim çözümler sunan ve yeni teknolojiler geliştiren bir yapıyla kendi bilişim sistemimizi inşa ediyoruz.</value>
+</data>
+<data name="AboutHistory4" xml:space="preserve">
+  <value>Geleceğimizi güvence altına alan en büyük değerimizin nitelikli insan kaynağımız olduğuna inanıyoruz. Dürüstlük, güven, takım ruhu, hizmet kalitesi ve yenilikçilik anlayışımız, kurumsal değerlerimizin temelini oluşturmaktadır.</value>
+</data>
+<data name="AboutHistory5" xml:space="preserve">
+  <value>Türkiye'nin önemli bilişim şirketlerinden biri olma hedefiyle, kamu ve özel sektördeki kuruluşlarla tecrübemizi paylaşmayı ve teknoloji sektöründe güçlü bir konuma ulaşmayı amaçlıyoruz.</value>
+</data>
+<data name="WhyChooseUs" xml:space="preserve">
+  <value>Neden Bizi Tercih Etmelisiniz?</value>
+</data>
+<data name="WhyChooseDescription" xml:space="preserve">
+  <value>Güvenilir iş ortaklığı ve çözüm odaklı hizmet anlayışı.</value>
+</data>
+<data name="Experience" xml:space="preserve">
+  <value>Tecrübe</value>
+</data>
+<data name="ExperienceDescription" xml:space="preserve">
+  <value>1997 yılından bu yana bilişim sektöründe edindiğimiz deneyimle farklı ihtiyaçlara yönelik çözümler sunuyoruz.</value>
+</data>
+<data name="SolutionOriented" xml:space="preserve">
+  <value>Çözüm Odaklılık</value>
+</data>
+<data name="SolutionDescription" xml:space="preserve">
+  <value>Teknolojik danışmanlıktan ürün tedariğine ve altyapı çalışmalarına kadar farklı alanlarda hizmet veriyoruz.</value>
+</data>
+<data name="ReliablePartnership" xml:space="preserve">
+  <value>Güvenilir İş Ortaklığı</value>
+</data>
+<data name="ReliableDescription" xml:space="preserve">
+  <value>Dürüstlük ve güven ilkelerini iş ilişkilerimizin merkezinde tutuyoruz.</value>
+</data>
+<data name="InnovativeApproach" xml:space="preserve">
+  <value>Yenilikçi Yaklaşım</value>
+</data>
+<data name="InnovativeDescription" xml:space="preserve">
+  <value>İnovasyona dayalı büyüme ve teknolojik gelişim için çalışmalarımızı sürdürüyoruz.</value>
+</data>
+<data name="OurDifference" xml:space="preserve">
+  <value>Farkımız Ne?</value>
+</data>
+<data name="CoreValuesDescription" xml:space="preserve">
+  <value>Kurumsal kültürümüzü oluşturan temel değerlerimiz.</value>
+</data>
+<data name="Honesty" xml:space="preserve">
+  <value>Dürüstlük</value>
+</data>
+<data name="Trust" xml:space="preserve">
+  <value>Güven</value>
+</data>
+<data name="CustomerFocus" xml:space="preserve">
+  <value>Müşteri Odaklılık</value>
+</data>
+<data name="TeamSpirit" xml:space="preserve">
+  <value>Takım Ruhu</value>
+</data>
+<data name="Stability" xml:space="preserve">
+  <value>İstikrar</value>
+</data>
+<data name="ServiceQuality" xml:space="preserve">
+  <value>Hizmet Kalitesi</value>
+</data>
+<data name="Innovation" xml:space="preserve">
+  <value>Yenilikçilik</value>
+</data>
+<data name="InvestmentInPeople" xml:space="preserve">
+  <value>İnsana Yatırım</value>
+</data>
+
+</root>

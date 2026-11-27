@@ -1,0 +1,28 @@
+﻿
+@using EBilBilisimWeb
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["Home"];
+}
+
+<section class="py-5">
+    <div class="container text-center py-5">
+
+        <h1 class="display-3 fw-bold">
+            @Localizer["MainSlogan"]
+        </h1>
+
+        <p class="lead mt-3">
+            @Localizer["SubSlogan"]
+        </p>
+
+        <a asp-controller="Home"
+           asp-action="Services"
+           class="btn btn-primary btn-lg mt-4">
+            @Localizer["OurServices"]
+        </a>
+
+    </div>
+</section>

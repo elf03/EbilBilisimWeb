@@ -1,0 +1,31 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "EBilBilisimWeb/1.0.0": {
+        "runtime": {
+          "EBilBilisimWeb.dll": {}
+        },
+        "resources": {
+          "en/EBilBilisimWeb.resources.dll": {
+            "locale": "en"
+          },
+          "tr/EBilBilisimWeb.resources.dll": {
+            "locale": "tr"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EBilBilisimWeb/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

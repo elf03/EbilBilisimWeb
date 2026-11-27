@@ -1,0 +1,73 @@
+@using EBilBilisimWeb
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["Partners"];
+}
+
+<!-- PARTNERS -->
+<section id="partners" class="partners-section">
+    <div class="container">
+
+        <div class="partners-heading text-center">
+    <span class="section-eyebrow">E-BİL BİLİŞİM</span>
+
+    <h1>@Localizer["Partners"]</h1>
+
+    <p>@Localizer["PartnersDescription"]</p>
+</div>
+
+        <div class="partners-logo-grid">
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/hp.png" alt="HP" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/dell.png" alt="Dell" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/huawei.png" alt="Huawei" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/supermicro.png" alt="Supermicro" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/dahua.png" alt="Dahua" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/teletek-electronics.png" alt="Teletek Electronics" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/kedacom.png" alt="Kedacom" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/aksa-generator.png" alt="Aksa Jeneratör" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/planet.png" alt="Planet" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/makelsan.png" alt="Makelsan" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/hikvision.png" alt="Hikvision" />
+            </div>
+
+            <div class="partner-logo-card">
+                <img src="~/images/partners/lenovo.png" alt="Lenovo" />
+            </div>
+
+        </div>
+    </div>
+</section>

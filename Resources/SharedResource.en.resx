@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+
+  <data name="Home" xml:space="preserve"><value>Home</value></data>
+  <data name="About" xml:space="preserve"><value>About Us</value></data>
+  <data name="Services" xml:space="preserve"><value>Our Services</value></data>
+  <data name="References" xml:space="preserve"><value>Our References</value></data>
+  <data name="Contact" xml:space="preserve"><value>Contact</value></data>
+  <data name="MainSlogan" xml:space="preserve"><value>Your projects matter to us!</value></data>
+  <data name="SubSlogan" xml:space="preserve"><value>Reliable Technology, Uninterrupted Service.</value></data>
+  <data name="OurServices" xml:space="preserve"><value>Our Services</value></data>
+  <data name="OurReferences" xml:space="preserve"><value>Our References</value></data>
+  <data name="ContactUs" xml:space="preserve"><value>Contact Us</value></data>
+
+
+<data name="CameraSystems" xml:space="preserve"><value>Camera and Security Systems</value></data>
+<data name="AudioVisual" xml:space="preserve"><value>Audio and Visual Systems</value></data>
+<data name="FireDetection" xml:space="preserve"><value>Fire Detection Systems</value></data>
+<data name="Infrastructure" xml:space="preserve"><value>Infrastructure Cabling Solutions</value></data>
+<data name="CentralBroadcast" xml:space="preserve"><value>Central Broadcasting System</value></data>
+<data name="ComputerPeripherals" xml:space="preserve"><value>Computer Peripheral Equipment</value></data>
+<data name="ReferencesDescription" xml:space="preserve"><value>Our trusted business and solution partners.</value></data>
+
+<data name="QuickLinks" xml:space="preserve"><value>Quick Links</value></data>
+<data name="FooterContactDescription" xml:space="preserve"><value>Feel free to contact us for your projects and questions.</value></data>
+<data name="Copyright" xml:space="preserve"><value>All rights reserved.</value></data>
+
+
+<data name="CorporateReferences" xml:space="preserve"><value>Corporate Logos</value></data>
+<data name="ProjectReferences" xml:space="preserve"><value>Our Projects and Partners</value></data>
+
+<data name="Ref01" xml:space="preserve"><value>GUBRETAS</value></data>
+<data name="Ref02" xml:space="preserve"><value>TARNET</value></data>
+<data name="Ref03" xml:space="preserve"><value>Turkish Agricultural Credit Cooperatives</value></data>
+<data name="Ref04" xml:space="preserve"><value>European Union and Financial Assistance Department</value></data>
+<data name="Ref05" xml:space="preserve"><value>Sincan Land Registry and Cadastre – Elvankent New Building</value></data>
+<data name="Ref06" xml:space="preserve"><value>Milas 500-Student Dormitory</value></data>
+<data name="Ref07" xml:space="preserve"><value>General Directorate of Revenue Policies</value></data>
+<data name="Ref08" xml:space="preserve"><value>General Directorate for Protection of Natural Assets</value></data>
+<data name="Ref09" xml:space="preserve"><value>General Directorate of Population and Citizenship Affairs</value></data>
+<data name="Ref10" xml:space="preserve"><value>VakıfBank Caddebostan Branch Renovation</value></data>
+<data name="Ref11" xml:space="preserve"><value>VakıfBank Dicle Branch Construction</value></data>
+<data name="Ref12" xml:space="preserve"><value>Keçiören Population Directorate</value></data>
+<data name="Ref13" xml:space="preserve"><value>Altındağ Population Directorate</value></data>
+<data name="Ref14" xml:space="preserve"><value>Mamak Population Directorate</value></data>
+<data name="Ref15" xml:space="preserve"><value>Üçer Engineering Inc.</value></data>
+<data name="Ref16" xml:space="preserve"><value>ON TASRAIM Ltd.</value></data>
+<data name="Ref17" xml:space="preserve"><value>Karton Advertising Production Ltd.</value></data>
+<data name="Ref18" xml:space="preserve"><value>Ani Media Production Ltd.</value></data>
+<data name="Ref19" xml:space="preserve"><value>Babaeski State Hospital – Public Hospitals Union</value></data>
+<data name="Ref20" xml:space="preserve"><value>National Library</value></data>
+<data name="Ref21" xml:space="preserve"><value>FATIH Education Project – Infrastructure Cabling</value></data>
+<data name="Ref22" xml:space="preserve"><value>Social Security Institution (SGK)</value></data>
+<data name="Ref23" xml:space="preserve"><value>Ankara Metropolitan Municipality</value></data>
+<data name="Ref24" xml:space="preserve"><value>Turk Telekom</value></data>
+<data name="Ref25" xml:space="preserve"><value>Izmir Sirinyer NATO Base</value></data>
+<data name="Ref26" xml:space="preserve"><value>Turkish Land Forces Command</value></data>
+<data name="Ref27" xml:space="preserve"><value>Kirikkale Police Department</value></data>
+
+<data name="Partners" xml:space="preserve"><value>Our Solution Partners</value></data>
+<data name="PartnersDescription" xml:space="preserve"><value>Technology brands and solution partners we work with.</value></data>
+
+
+<data name="AboutSubtitle" xml:space="preserve">
+  <value>Reliable Technology, Uninterrupted Service.</value>
+</data>
+<data name="OurStory" xml:space="preserve">
+  <value>Our Corporate Story</value>
+</data>
+<data name="AboutHistory1" xml:space="preserve">
+  <value>Founded in 1997 as İlkadım Bilgisayar, our company continued its operations in 2013 under the name E-Bil Bilişim ve Teknoloji Hizmetleri following a change in its founding partnership structure.</value>
+</data>
+<data name="AboutHistory2" xml:space="preserve">
+  <value>Since our establishment, we have provided IT services to public institutions and private sector companies in various areas, including technology consulting, infrastructure cabling and product supply.</value>
+</data>
+<data name="AboutHistory3" xml:space="preserve">
+  <value>At E-Bil, we continue our work and investments with a focus on innovation-driven, sustainable growth and success. Going beyond system integration, we aim to build our own IT ecosystem through turnkey solutions and the development of new technologies.</value>
+</data>
+<data name="AboutHistory4" xml:space="preserve">
+  <value>We believe our most valuable asset is our qualified human resources. Honesty, trust, team spirit, service quality and innovation form the foundation of our corporate values.</value>
+</data>
+<data name="AboutHistory5" xml:space="preserve">
+  <value>Our goal is to become one of Türkiye's leading IT companies by sharing our experience with public and private sector organizations and strengthening our position in the technology industry.</value>
+</data>
+<data name="WhyChooseUs" xml:space="preserve">
+  <value>Why Choose Us?</value>
+</data>
+<data name="WhyChooseDescription" xml:space="preserve">
+  <value>Reliable partnerships and a solution-oriented approach to service.</value>
+</data>
+<data name="Experience" xml:space="preserve">
+  <value>Experience</value>
+</data>
+<data name="ExperienceDescription" xml:space="preserve">
+  <value>Since 1997, we have been providing solutions for diverse needs through our experience in the IT sector.</value>
+</data>
+<data name="SolutionOriented" xml:space="preserve">
+  <value>Solution-Oriented Approach</value>
+</data>
+<data name="SolutionDescription" xml:space="preserve">
+  <value>We provide services in various fields, from technology consulting and product supply to infrastructure projects.</value>
+</data>
+<data name="ReliablePartnership" xml:space="preserve">
+  <value>Reliable Partnership</value>
+</data>
+<data name="ReliableDescription" xml:space="preserve">
+  <value>We place honesty and trust at the center of our business relationships.</value>
+</data>
+<data name="InnovativeApproach" xml:space="preserve">
+  <value>Innovative Approach</value>
+</data>
+<data name="InnovativeDescription" xml:space="preserve">
+  <value>We continue our efforts to support innovation-driven growth and technological development.</value>
+</data>
+<data name="OurDifference" xml:space="preserve">
+  <value>What Makes Us Different?</value>
+</data>
+<data name="CoreValuesDescription" xml:space="preserve">
+  <value>The core values that shape our corporate culture.</value>
+</data>
+<data name="Honesty" xml:space="preserve">
+  <value>Honesty</value>
+</data>
+<data name="Trust" xml:space="preserve">
+  <value>Trust</value>
+</data>
+<data name="CustomerFocus" xml:space="preserve">
+  <value>Customer Focus</value>
+</data>
+<data name="TeamSpirit" xml:space="preserve">
+  <value>Team Spirit</value>
+</data>
+<data name="Stability" xml:space="preserve">
+  <value>Stability</value>
+</data>
+<data name="ServiceQuality" xml:space="preserve">
+  <value>Service Quality</value>
+</data>
+<data name="Innovation" xml:space="preserve">
+  <value>Innovation</value>
+</data>
+<data name="InvestmentInPeople" xml:space="preserve">
+  <value>Investment in People</value>
+</data>
+
+
+</root>

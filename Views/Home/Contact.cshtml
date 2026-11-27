@@ -1,0 +1,16 @@
+@using EBilBilisimWeb
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["ContactUs"];
+}
+
+<!-- CONTACT -->
+<section id="contact" class="py-5" style="background: #F1F4F8;">
+    <div class="container text-center">
+        <h2 class="fw-bold">
+            @Localizer["ContactUs"]
+        </h2>
+    </div>
+</section>

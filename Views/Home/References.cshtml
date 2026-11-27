@@ -1,0 +1,98 @@
+@using EBilBilisimWeb
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["OurReferences"];
+}
+
+<!-- REFERENCES -->
+<section id="references" class="references-section">
+    <div class="container">
+
+      <div class="section-heading text-center">
+    <span class="section-eyebrow">E-BİL BİLİŞİM</span>
+
+    <h1>@Localizer["OurReferences"]</h1>
+
+    <p>@Localizer["ReferencesDescription"]</p>
+</div>
+
+        <!-- KURUMSAL LOGOLAR -->
+        <div class="references-subheading">
+            <h3>@Localizer["CorporateReferences"]</h3>
+        </div>
+
+        <div class="reference-logo-grid">
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/ankara-universitesi.png"
+                     alt="Ankara Üniversitesi" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/cevre-sehircilik-bakanligi.png"
+                     alt="Çevre ve Şehircilik Bakanlığı" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/tarim-kredi-kooperatifleri.png"
+                     alt="Tarım Kredi Kooperatifleri" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/tika.png"
+                     alt="TİKA" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/hacettepe-logo.png"
+                     alt="Hacettepe Üniversitesi" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/nufus-vatandaslik-isleri.png"
+                     alt="Nüfus ve Vatandaşlık İşleri" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/odtu.png"
+                     alt="ODTÜ" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/gelir-idaresi-baskanligi.png"
+                     alt="Gelir İdaresi Başkanlığı" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/trt.png"
+                     alt="TRT" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/vakifbank.png"
+                     alt="VakıfBank" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/turk-telekom.png"
+                     alt="Türk Telekom" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/roketsan.png"
+                     alt="Roketsan" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/ankara-buyuksehir-belediyesi.png"
+                     alt="Ankara Büyükşehir Belediyesi" asp-append-version="true" />
+            </div>
+
+            <div class="reference-logo-card">
+                <img src="~/images/references/sinpas.png"
+                     alt="Sinpaş" asp-append-version="true" />
+            </div>
+
+        </div>
